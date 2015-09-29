@@ -1,2 +1,8 @@
 Here you can see the overall work-flow of the project:
-![Start the tour with the blue info button](https://github.com/lodum/CancerExplorer/tree/master/web%20application/libraries/Images/tour2.png)
+![Animation of the functionality](https://github.com/lodum/CancerExplorer/blob/master/web%20application/libraries/Images/workfow.png)
+
+
+The application is based on HTML/CSS/JavaScript
+Detailed information about used packages you can find here:
+
+https://github.com/lodum/CancerExplorer/blob/master/web%20application/libraries/library_list/component.js
