@@ -1,7 +1,7 @@
 Welcome to the CancerExplorer wiki!
 
 
-How you can access the application?
+How you can I access the application?
 
 Necessary: Internet connection, installed Browser with enabled JavaScript functionality (application is Chrome, Firefox tested)
 
