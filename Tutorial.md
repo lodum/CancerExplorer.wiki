@@ -15,5 +15,7 @@ The animations illustrate the function process.
 
 Single function animations can also be accessed here:
 http://friedrichmueller-gi.de/description_explorer.html
+
 http://friedrichmueller-gi.de/description_background.html
+
 http://friedrichmueller-gi.de/description_data.html
