@@ -13,7 +13,8 @@ or download it manually by 'Download ZIP' Button from the Github web page.
 2. Start the application with the index.html file from the project (/web%20application/ ) folder.
 
 3. Now all developed functions should work.
-Hint!: Special plugins like the GeoSearch toolbar need to be run in a server environment. For this start the app from a server or use a local server environment like XAMPP (https://www.apachefriends.org/de/index.html).
+
+Hint!: Special plugins like the GeoSearch toolbar need to be run in a server environment. For this, start the app from an online server or use a local server environment like XAMPP (https://www.apachefriends.org/de/index.html).
 
 Furthermore,
-an online demo of the application is available: http://friedrichmueller-gi.de/ 
+a demo of the application is available here: http://friedrichmueller-gi.de/ 
