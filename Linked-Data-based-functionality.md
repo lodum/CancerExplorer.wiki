@@ -1,4 +1,4 @@
-Linked Data makes different information of one resource accessible. In this function the user can explore e.g. carcinogen with descriptive texts and further links.
+Linked Data makes different distributed information of one resource accessible. In this function the user can explore e.g. carcinogen with descriptive texts and further links.
 
 ![Animation of the functionality](https://github.com/lodum/CancerExplorer/blob/master/web%20application/libraries/Images/furtherlinks3.png)
 
