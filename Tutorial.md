@@ -1,4 +1,4 @@
-**How I know the functionality of CancerExplorer app?**
+**What are the functions of CancerExplorer app?**
 
 Besides an overview at the Github CancerExplorer page you can run the application and can access a functionality tour:
 by clicking the blue info button
