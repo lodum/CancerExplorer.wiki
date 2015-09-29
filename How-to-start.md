@@ -6,7 +6,8 @@ How you can access the application?
 Necessary: Internet connection, installed Browser with enabled JavaScript functionality (application is Chrome, Firefox tested)
 
 1. Get the code:
-Clone CancerExplorer `git clone https://github.com/lodum/CancerExplorer.git`
+Clone CancerExplorer:
+ `git clone https://github.com/lodum/CancerExplorer.git`
 or download it manually by 'Download ZIP' Button from the Github web page.
 
 2. Start the application with the index.html file from the project (/web%20application/ ) folder.
