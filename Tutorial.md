@@ -14,6 +14,7 @@ The animations illustrate the function process.
 ![Animation of the functionality](https://github.com/lodum/CancerExplorer/blob/master/web%20application/libraries/Images/tour4.jpg)
 
 Single function animations can also be accessed here:
+
 http://friedrichmueller-gi.de/description_explorer.html
 
 http://friedrichmueller-gi.de/description_background.html
